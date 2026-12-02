@@ -1,0 +1,10 @@
+{
+  "name": "Gather — Prayer game",
+  "short_name": "Gather",
+  "description": "A calm multiplayer prayer movement game for 2–6 people.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#47634c",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
