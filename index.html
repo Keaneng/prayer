@@ -34,7 +34,7 @@
 <div class="toast" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL=localStorage.getItem('gather_supabase_url')||'';const SUPABASE_KEY=localStorage.getItem('gather_supabase_key')||'';
+const SUPABASE_URL=localStorage.getItem('gather_supabase_url')||'https://zmezpmgprkrkcxiulqpr.supabase.co';const SUPABASE_KEY=localStorage.getItem('gather_supabase_key')||'sb_publishable_5oug42dU-qYIkQgQ1tVkYw_WC-FR55n';
 const storageKey='gather_prayer_v1';let profile=JSON.parse(localStorage.getItem('gather_profile')||'{"name":""}');let rooms=JSON.parse(localStorage.getItem(storageKey)||'{}');let active=null;let roundCount=3;let cameraStream=null;let sensorTimer=null;let lastMotion=0;let lastFrame=null;let handDirection=0;let moveEnergy=0;let realtime=null;let db=null;
 if(SUPABASE_URL&&SUPABASE_KEY&&window.supabase)db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=s=>document.querySelector(s);const makeId=()=>Math.random().toString(36).slice(2,10);const genCode=()=>{let a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',c='';for(let i=0;i<6;i++)c+=a[Math.random()*a.length|0];return c};
